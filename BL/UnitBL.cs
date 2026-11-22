@@ -8,6 +8,9 @@ using System.Threading.Tasks;
 
 namespace BL
 {
+    /// <summary>
+    /// שינויים
+    /// </summary>
     public  class UnitBL
     {
         public bool AddUnit(Unit unit)
