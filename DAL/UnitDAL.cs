@@ -14,7 +14,8 @@ namespace DAL
         {
             try
             {
-                using DAL.SylabusDBContext ctx = new();
+
+                using  SylabusDBContext ctx = new();
                 ctx.Units.Add(unit);
                 ctx.SaveChanges();
                 return true;

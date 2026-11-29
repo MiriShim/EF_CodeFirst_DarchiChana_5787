@@ -1,5 +1,5 @@
 ﻿using DAL;
- 
+using DTO;
 using Entities;
 using Microsoft.AspNetCore.Mvc;
 
@@ -13,11 +13,10 @@ namespace SylabuseWebAPI.Controllers
     {
         // GET: api/<UnitsController>
         [HttpGet]
-        public IEnumerable<Unit> Get()
+         public IEnumerable<UnitDTO> Get()
         {
             var a=new BL.UnitBL().GetAllUnits();
             return a;
-
         }
 
 

@@ -20,6 +20,6 @@ namespace Entities
         //[ForeignKey("Unit") ]
         //public int ParentUnit { get; set; }
 
-        public virtual  Unit  ParentUnit { get; set; }
+        public    Unit  ParentUnit { get; set; }
     }
 }

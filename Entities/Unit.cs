@@ -21,5 +21,7 @@ namespace Entities
         public int SubjectId { get; set; }
         public virtual Subject? Subject { get; set; }
 
+        public ICollection<SubUnit>  SubUnits { get; set; }
+
     }
 }
